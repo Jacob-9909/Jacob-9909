@@ -16,13 +16,13 @@ Hello! I'm **Woohyuck Jeong**, an AI Agent Developer building intelligent agenti
 
 ---
 
+<!--
 ## GitHub Stats
 
 <p align="center">
   <img src="https://ghchart.rshah.org/6C63FF/Jacob-9909" alt="contribution chart" width="820" />
 </p>
-
----
+-->
 
 ## Studying
 - Agent System Design (MCP, Tool Use, Multi-Agent Orchestration)
@@ -40,9 +40,11 @@ Hello! I'm **Woohyuck Jeong**, an AI Agent Developer building intelligent agenti
 
 ---
 
+<!--
 <p align="center">
  <img width="1000" src="https://raw.githubusercontent.com/Jacob-9909/Jacob-9909/output/github-snake.svg" alt="snake"/>
 </p>
+-->
 
 <p align="center">
   <a href="https://jacob-log.vercel.app"><img src="https://img.shields.io/badge/Blog-000000?style=flat-square&logo=notion&logoColor=white"/></a>
